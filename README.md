@@ -1,8 +1,8 @@
 # Midnight Oil
 
-A tiny macOS menu bar app that makes "burning the midnight oil" literal.
+A macOS menu bar lamp that burns oil while you work past bedtime. Pick a bedtime and a lamp size. The lamp burns while the keyboard or mouse is active and pauses after two minutes of inactivity. Your settings and recent history stay on your Mac.
 
-Every night your lamp starts with a fixed amount of oil. After your bedtime, every minute you're at the keyboard or mouse burns some of it. When the lamp runs dry, it's time for bed.
+[Download the latest release](https://github.com/16arsal/midnight-oil/releases/latest) · [Installation instructions](#install) · [Browse the Swift source](main.swift)
 
 ![Midnight Oil: the menu bar lantern and the panel in each state](docs/preview.png)
 
