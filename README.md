@@ -18,7 +18,18 @@ Every night your lamp starts with a fixed amount of oil. After your bedtime, eve
 
 ## Install
 
-### Build it yourself (recommended)
+### Download
+
+1. Download **Midnight-Oil.zip** from the [latest release](https://github.com/16arsal/midnight-oil/releases/latest) and unzip it.
+2. Move **Midnight Oil.app** to your Applications folder.
+3. Open it. macOS will say it can't verify the developer, because the app isn't notarized by Apple yet. Click **Done**.
+4. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to Midnight Oil. Confirm with your password.
+
+You only do this once. On macOS 14 or earlier you can instead right-click the app, choose **Open**, then **Open** again.
+
+The lantern appears in your menu bar, and the panel opens once so you can see what it does.
+
+### Build it yourself
 
 Needs macOS 13 or later and the Xcode command line tools (`xcode-select --install`).
 
@@ -29,11 +40,7 @@ cd midnight-oil
 open "Midnight Oil.app"
 ```
 
-Move `Midnight Oil.app` to your Applications folder before you turn on Open at login.
-
-### Download
-
-If there's a build on the Releases page, note that it's ad-hoc signed and not notarized. macOS will block it the first time: right-click the app, choose Open, then confirm.
+Move `Midnight Oil.app` to your Applications folder before you turn on Open at login. An app you build yourself opens without the security warning.
 
 ## Keyboard and accessibility
 
