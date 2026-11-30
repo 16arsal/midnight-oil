@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T09:13:55.117141+00:00",
+  "title": "Design System: Midnight Oil",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Midnight Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#000000",
+          "#1C1C1C",
+          "#262626",
+          "#2A2A2A",
+          "#3A3A3A",
+          "#6E6E6E",
+          "#8C8C8C",
+          "#FFFFFF"
+        ]
+      },
+      "track": {
+        "role": "neutral",
+        "displayName": "Empty Tank",
+        "canonical": "#1C1C1C",
+        "tonalRamp": [
+          "#000000",
+          "#1C1C1C",
+          "#262626",
+          "#2A2A2A",
+          "#3A3A3A",
+          "#6E6E6E",
+          "#8C8C8C",
+          "#FFFFFF"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#262626",
+        "tonalRamp": [
+          "#000000",
+          "#1C1C1C",
+          "#262626",
+          "#2A2A2A",
+          "#3A3A3A",
+          "#6E6E6E",
+          "#8C8C8C",
+          "#FFFFFF"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Lifted Black",
+        "canonical": "#2A2A2A",
+        "tonalRamp": [
+          "#000000",
+          "#1C1C1C",
+          "#262626",
+          "#2A2A2A",
+          "#3A3A3A",
+          "#6E6E6E",
+          "#8C8C8C",
+          "#FFFFFF"
+        ]
+      },
+      "off": {
+        "role": "neutral",
+        "displayName": "Spent Grey",
+        "canonical": "#3A3A3A",
+        "tonalRamp": [
+          "#000000",
+          "#1C1C1C",
+          "#262626",
+          "#2A2A2A",
+          "#3A3A3A",
+          "#6E6E6E",
+          "#8C8C8C",
+          "#FFFFFF"
+        ]
+      },
+      "outline": {
+        "role": "neutral",
+        "displayName": "Control Outline",
+        "canonical": "#6E6E6E",
+        "tonalRamp": [
+          "#000000",
+          "#1C1C1C",
+          "#262626",
+          "#2A2A2A",
+          "#3A3A3A",
+          "#6E6E6E",
+          "#8C8C8C",
+          "#FFFFFF"
+        ]
+      },
+      "dim": {
+        "role": "neutral",
+        "displayName": "Ash Grey",
+        "canonical": "#8C8C8C",
+        "tonalRamp": [
+          "#000000",
+          "#1C1C1C",
+          "#262626",
+          "#2A2A2A",
+          "#3A3A3A",
+          "#6E6E6E",
+          "#8C8C8C",
+          "#FFFFFF"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#000000",
+          "#1C1C1C",
+          "#262626",
+          "#2A2A2A",
+          "#3A3A3A",
+          "#6E6E6E",
+          "#8C8C8C",
+          "#FFFFFF"
+        ]
+      },
+      "oil": {
+        "role": "primary",
+        "displayName": "Lamp Oil Yellow",
+        "canonical": "#F5C54A",
+        "tonalRamp": [
+          "#3A2C08",
+          "#5C470F",
+          "#806318",
+          "#A68123",
+          "#CCA032",
+          "#F5C54A",
+          "#F9DA8A",
+          "#FCEDC6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The oil-left figure or 'Empty'. One per panel."
+      },
+      "display-unit": {
+        "displayName": "Display Unit",
+        "purpose": "Grey h and m units beside the figure, 0.3 x display size."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The line under the figure."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section heading (Last seven nights)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Settings row labels and the Quit row."
+      },
+      "body-value": {
+        "displayName": "Body Value",
+        "purpose": "Bedtime value in the stepper."
+      },
+      "detail": {
+        "displayName": "Detail",
+        "purpose": "One grey explanatory line under the headline, max two lines."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Segment labels and the menu bar title."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Week total and shortcut hint, Ash Grey."
+      },
+      "day": {
+        "displayName": "Day",
+        "purpose": "Weekday labels under bars; tonight at 600 in Ink White."
+      },
+      "day-value": {
+        "displayName": "Day Value",
+        "purpose": "Per-night oil left, compact; 'dry' at 600 in Ink White."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-window",
+        "value": "system NSWindow shadow (hasShadow = true)",
+        "purpose": "The only depth on the panel; platform-provided."
+      },
+      {
+        "name": "app-icon",
+        "value": "0 1.2% 2.5% rgba(0,0,0,0.3)",
+        "purpose": "macOS app icon tile drop shadow, scaled to icon size. App icon only."
+      }
+    ],
+    "motion": [],
+    "strokes": [
+      {
+        "name": "outline",
+        "value": "1pt #6E6E6E",
+        "purpose": "Segmented box, stepper circles; 1.2pt on switch."
+      },
+      {
+        "name": "focus-ring",
+        "value": "1.5pt #FFFFFF, 4pt offset",
+        "purpose": "Keyboard focus only."
+      },
+      {
+        "name": "chevron",
+        "value": "1.5pt round cap and join",
+        "purpose": "Stepper chevrons."
+      },
+      {
+        "name": "untracked-dash",
+        "value": "1pt #6E6E6E, dash 2 / 2.5",
+        "purpose": "Nights before install."
+      },
+      {
+        "name": "lantern",
+        "value": "1.3 units on a 20 x 22 grid",
+        "purpose": "Menu bar and app icon lantern."
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Oil Line",
+      "kind": "custom",
+      "refersTo": "oil-gauge",
+      "description": "Tonight's oil: the one yellow line, full content width.",
+      "html": "<div class=\"ds-oil\"><div class=\"ds-oil-fill\" style=\"width:62%\"></div></div>",
+      "css": ".ds-oil{width:276px;height:4px;border-radius:2px;background:#1C1C1C;overflow:hidden}.ds-oil-fill{height:4px;border-radius:2px;background:#F5C54A}"
+    },
+    {
+      "name": "Week Bars",
+      "kind": "custom",
+      "refersTo": "week-bar",
+      "description": "Seven 8pt capsules filled to each night's oil left; dashed before install.",
+      "html": "<div class=\"ds-week\"><div class=\"ds-bar ds-untracked\"></div><div class=\"ds-bar\"><i style=\"height:60%\"></i></div><div class=\"ds-bar\"><i style=\"height:100%\"></i></div><div class=\"ds-bar\"></div><div class=\"ds-bar\"><i style=\"height:30%\"></i></div></div>",
+      "css": ".ds-week{display:flex;gap:31px;background:#000;padding:16px}.ds-bar{position:relative;width:8px;height:46px;border-radius:4px;background:#1C1C1C;overflow:hidden}.ds-bar i{position:absolute;left:0;right:0;bottom:0;border-radius:4px;background:#F5C54A}.ds-untracked{background:none;border:1px dashed #6E6E6E;box-sizing:border-box}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "chip",
+      "refersTo": "segmented",
+      "description": "Lamp holds: outlined segments, selected fills white.",
+      "html": "<div class=\"ds-seg\"><button>30m</button><button>1h</button><button class=\"on\">2h</button><button>3h</button></div>",
+      "css": ".ds-seg{display:inline-flex;border:1px solid #6E6E6E;border-radius:6px;overflow:hidden;background:#000}.ds-seg button{font-family: Inter, sans-serif; font-variant-numeric: tabular-nums;width:42px;height:26px;font-size:12.5px;font-weight:500;color:#FFF;background:none;border:0;border-left:1px solid #6E6E6E;cursor:default}.ds-seg button:first-child{border-left:0}.ds-seg button:hover{background:#2A2A2A}.ds-seg button.on{background:#FFF;color:#000}.ds-seg button:focus-visible{outline:1.5px solid #FFF;outline-offset:4px}"
+    },
+    {
+      "name": "Stepper",
+      "kind": "button",
+      "refersTo": "stepper-button",
+      "description": "Bedtime: two outlined circular chevron buttons around a tabular value.",
+      "html": "<div class=\"ds-step\"><button aria-label=\"Earlier\"><svg width=\"10\" height=\"12\" viewBox=\"0 0 10 12\"><path d=\"M7 1.5 3 6l4 4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><span>11:00 PM</span><button aria-label=\"Later\"><svg width=\"10\" height=\"12\" viewBox=\"0 0 10 12\"><path d=\"M3 1.5 7 6l-4 4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button></div>",
+      "css": ".ds-step{display:inline-flex;align-items:center;background:#000;color:#FFF}.ds-step span{font-family: Inter, sans-serif; font-variant-numeric: tabular-nums;width:88px;text-align:center;font-size:13.5px;font-weight:500}.ds-step button{width:24px;height:24px;border-radius:50%;border:1px solid #6E6E6E;background:none;color:#FFF;display:grid;place-items:center;padding:0}.ds-step button:hover{background:#2A2A2A}.ds-step button:disabled{border-color:#3A3A3A;color:#3A3A3A;background:none}.ds-step button:focus-visible{outline:1.5px solid #FFF;outline-offset:4px}"
+    },
+    {
+      "name": "Switch",
+      "kind": "input",
+      "refersTo": "switch",
+      "description": "Open at login: outlined pill, on fills white.",
+      "html": "<button class=\"ds-switch\" role=\"switch\" aria-checked=\"false\"></button> <button class=\"ds-switch on\" role=\"switch\" aria-checked=\"true\"></button>",
+      "css": ".ds-switch{position:relative;width:40px;height:22px;border-radius:11px;border:1.2px solid #6E6E6E;background:#000;padding:0}.ds-switch::after{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#8C8C8C}.ds-switch:hover{background:#2A2A2A}.ds-switch.on{background:#FFF;border-color:#FFF}.ds-switch.on::after{left:auto;right:2px;background:#000}.ds-switch:focus-visible{outline:1.5px solid #FFF;outline-offset:4px}"
+    },
+    {
+      "name": "Row Button",
+      "kind": "button",
+      "refersTo": "row-button",
+      "description": "Quit row: full-width, no resting fill, lifts on hover.",
+      "html": "<button class=\"ds-row\"><span>Quit Midnight Oil</span><kbd>⌘Q</kbd></button>",
+      "css": ".ds-row{display:flex;justify-content:space-between;align-items:center;width:292px;height:30px;padding:0 8px;border:0;border-radius:6px;background:#000;color:#FFF;font-family:Inter,sans-serif;font-size:13.5px}.ds-row kbd{font:inherit;font-size:12px;color:#8C8C8C}.ds-row:hover{background:#2A2A2A}.ds-row:focus-visible{outline:1.5px solid #FFF}"
+    },
+    {
+      "name": "Oil Figure",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "The 64pt light figure with grey units, headline and detail line.",
+      "html": "<div class=\"ds-fig\"><div class=\"ds-num\">1<small>h</small>13<small>m</small></div><div class=\"ds-head\">of oil left tonight</div><div class=\"ds-detail\">47m burned since 11:00 PM.</div></div>",
+      "css": ".ds-fig{background:#000;color:#FFF;padding:18px 22px;font-family:Inter,sans-serif}.ds-num{font-size:64px;font-weight:300;letter-spacing:-0.04em;font-variant-numeric:tabular-nums;line-height:1.2}.ds-num small{font-size:19.2px;font-weight:400;color:#8C8C8C;letter-spacing:0;margin:0 0.6em 0 0.3em}.ds-head{font-size:15px;font-weight:500;margin-top:4px}.ds-detail{font-size:12.5px;color:#8C8C8C;margin-top:6px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Only Light in the Room",
+    "overview": "A pure black panel in a dark room, where the single colour on screen is the oil itself. Everything else is white, grey or black ink on a #000000 ground, drawn flat in code with no gradients and no ornament. The figure for the oil left tonight is the largest thing on the surface; how much yellow remains is the answer at a glance, before any text is read.\n\nThe system is quiet and dense: a 320pt panel, one large light numeral, short plain lines of Inter, thin outlined controls that fill white when chosen. Depth is almost absent; the panel floats on the system window shadow and is otherwise flat. The lantern (menu bar icon and app icon) is the one drawn figure, built from flat strokes and fills on a 20 x 22 grid, its glass and tank glowing yellow with tonight's oil.\n\nVisual rejections confirmed by the user: gradients anywhere, a storybook rendition, a warm-umber monotone, franchise imagery.",
+    "keyCharacteristics": [
+      "Black ground, white and grey ink, yellow reserved for oil.",
+      "Inter throughout, bundled, with tabular numerals on every number.",
+      "One 64pt light figure with small grey units dominates the first glance.",
+      "Flat shapes, rounded ends, hairline structure; no gradients, no textures.",
+      "Selected and on states fill white; hover lifts to a near-black grey."
+    ],
+    "rules": [
+      {
+        "name": "The Oil Is the Only Colour Rule",
+        "body": "Yellow appears only where it shows oil or the oil's light. Never use it for buttons, selection, focus, links or emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The White Means Chosen Rule",
+        "body": "A selected or on state fills with Ink White and flips its text to Midnight Black; there is no accent-coloured selection.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numbers Rule",
+        "body": "Every duration, time and count is set with tabular numerals so figures do not shift as the oil burns.",
+        "section": "typography"
+      },
+      {
+        "name": "The Light Figure Rule",
+        "body": "The largest type is the lightest weight (300). Emphasis below it comes from size and Ink White, never from bold.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Panel Rule",
+        "body": "Inside the panel nothing casts a shadow and nothing has a gradient. Depth is a 1pt line or a fill, never a blur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the ground true black (#000000) and set all text in bundled Inter.",
+      "**Do** use Lamp Oil Yellow only for oil: the oil line, bar fills, and the lantern's glass and tank.",
+      "**Do** fill selected and on states with Ink White and flip their text to Midnight Black.",
+      "**Do** set every number with tabular numerals.",
+      "**Do** draw unmeasured history as a dashed Control Outline frame, never as a full or empty bar.",
+      "**Do** separate sections with 1pt Hairline rules inside the 22pt gutter."
+    ],
+    "donts": [
+      "**Don't** use gradients anywhere, including the lantern and app icon.",
+      "**Don't** use yellow for selection, focus, hover, links or emphasis.",
+      "**Don't** add shadows inside the panel; the window shadow and app icon shadow are the only ones.",
+      "**Don't** use a weight heavier than 600 or make the figure bold.",
+      "**Don't** add illustration or franchise imagery beyond the flat lantern."
+    ]
+  }
+}

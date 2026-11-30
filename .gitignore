@@ -1,0 +1,10 @@
+# Build output (rebuild with ./build.sh)
+Midnight Oil.app/
+.build/
+*.zip
+.DS_Store
+
+# Impeccable runtime files
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/config.local.json
