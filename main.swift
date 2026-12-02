@@ -789,6 +789,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func toggleLogin() {
         let svc = SMAppService.mainApp
+        if svc.status == .requiresApproval {
+            SMAppService.openSystemSettingsLoginItems()
+            panel.loginOn = false
+            return
+        }
         do {
             if svc.status == .enabled { try svc.unregister() } else { try svc.register() }
             if svc.status == .requiresApproval { SMAppService.openSystemSettingsLoginItems() }
